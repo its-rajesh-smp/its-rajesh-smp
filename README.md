@@ -4,7 +4,7 @@ Software Engineer at [Ocean Friends](https://oceanfriends.ai/) building a React 
 
 I moved from mechanical engineering into software development in 2022, and I now work across the stack with React, React Native, Next.js, Node.js, NestJS, PostgreSQL, AWS, Docker, and agentic AI systems. These days, Claude Code and Codex are my everyday pair programmers.
 
-[Portfolio](https://www.itsrajeshsmp.online) | [LinkedIn](https://www.linkedin.com/in/rajeshsmp/) | [Email](mailto:its.rajeshsmp@gmail.com) | [Medium](https://medium.com/@its.rajeshsmp)
+[Portfolio](https://www.rajeshsmp.space) | [LinkedIn](https://www.linkedin.com/in/rajeshsmp/) | [Email](mailto:its.rajeshsmp@gmail.com) | [Medium](https://medium.com/@its.rajeshsmp)
 
 ---
 
@@ -117,4 +117,4 @@ A personal finance tracker with Google Auth, transaction CRUD, filtering, catego
 
 I'm always happy to talk about full-stack and mobile engineering, backend systems, AI agents, databases, and production architecture.
 
-[LinkedIn](https://www.linkedin.com/in/rajeshsmp/) | [Portfolio](https://www.itsrajeshsmp.online) | [Email](mailto:its.rajeshsmp@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rajeshsmp/) | [Portfolio](https://www.rajeshsmp.space) | [Email](mailto:its.rajeshsmp@gmail.com)
